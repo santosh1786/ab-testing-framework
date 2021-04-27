@@ -1,1 +1,2 @@
 - 2021-04-30: Clean up unused imports
+- 2021-04-27: Refactor utility functions
